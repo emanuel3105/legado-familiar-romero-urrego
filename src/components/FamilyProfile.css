@@ -1,0 +1,154 @@
+﻿.fp-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: #17291fc9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.fp-panel {
+  position: relative;
+  width: min(850px, 100%);
+  max-height: 92vh;
+  overflow-y: auto;
+  background: #f5f0e4;
+  color: #304535;
+  border: 1px solid #b49a60;
+  border-radius: 16px;
+  font-family: Georgia, serif;
+  box-shadow: 0 20px 70px #0004;
+}
+
+.fp-header {
+  text-align: center;
+  padding: 32px 20px;
+  background: #304535;
+  color: #fffaf0;
+}
+
+.fp-header h1 {
+  margin: 12px 0;
+  font-size: 30px;
+}
+
+.fp-header span {
+  letter-spacing: 4px;
+  font-size: 11px;
+  color: #d8c491;
+}
+
+.fp-portrait {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 20px;
+  border-radius: 50%;
+  background: #e5dfcc;
+  border: 2px solid #b49a60;
+  color: #304535;
+  display: grid;
+  place-items: center;
+  font-size: 48px;
+  object-fit: cover;
+}
+
+.fp-close {
+  position: absolute;
+  right: 15px;
+  top: 12px;
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.fp-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 16px;
+  border-bottom: 1px solid #c6bda5;
+}
+
+.fp-tabs button,
+.fp-relatives button,
+.fp-open-button {
+  padding: 10px 16px;
+  border: 1px solid #b49a60;
+  border-radius: 6px;
+  background: #fffdf7;
+  color: #304535;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.fp-tabs button.active,
+.fp-open-button {
+  background: #304535;
+  color: #fffaf0;
+}
+
+.fp-content {
+  padding: 25px 32px;
+  min-height: 220px;
+  line-height: 1.7;
+}
+
+.fp-details,
+.fp-memory,
+.fp-story {
+  background: #fffdf7;
+  border: 1px solid #d8cfb7;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.fp-relatives {
+  margin-bottom: 22px;
+}
+
+.fp-relatives button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 7px 0;
+}
+
+.fp-relatives small {
+  display: block;
+  color: #94735b;
+}
+
+.fp-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(160px,1fr));
+  gap: 15px;
+}
+
+.fp-gallery figure {
+  margin: 0;
+}
+
+.fp-gallery img,
+.fp-content video {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.fp-footer {
+  padding: 20px;
+  text-align: center;
+  border-top: 1px solid #c6bda5;
+  font-size: 12px;
+}
+
+.fp-open-button {
+  width: 100%;
+  margin-top: 12px;
+}

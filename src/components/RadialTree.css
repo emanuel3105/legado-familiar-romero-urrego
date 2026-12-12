@@ -1,0 +1,172 @@
+﻿.radial-workspace {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #f5f0e4;
+  color: #304535;
+  font-family: Georgia, serif;
+}
+
+.radial-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.radial-person {
+  cursor: pointer;
+}
+
+.radial-person circle {
+  transition: stroke-width 0.2s;
+}
+
+.radial-person:hover circle {
+  stroke: #b49a60;
+  stroke-width: 5;
+}
+
+.radial-toolbar {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  display: flex;
+  gap: 6px;
+  z-index: 10;
+}
+
+.radial-toolbar button,
+.radial-profile button {
+  padding: 8px 14px;
+  border: 1px solid #b49a60;
+  border-radius: 6px;
+  background: #fffdf7;
+  color: #304535;
+  cursor: pointer;
+}
+
+.radial-toolbar button:hover {
+  background: #e5dfcc;
+}
+
+.radial-profile {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  width: 240px;
+  padding: 20px;
+  background: #fffdf7;
+  border: 1px solid #b49a60;
+  border-radius: 10px;
+  box-shadow: 0 4px 18px #30453522;
+}
+
+.radial-profile h3 {
+  margin-top: 0;
+  color: #304535;
+}
+
+.radial-svg {
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+}
+
+.radial-svg:active {
+  cursor: grabbing;
+}
+
+.radial-toolbar {
+  flex-wrap: wrap;
+  max-width: calc(100% - 36px);
+}
+
+.radial-profile {
+  z-index: 12;
+  width: 280px;
+  max-width: calc(100% - 40px);
+  max-height: calc(100% - 80px);
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.radial-profile h4 {
+  margin: 18px 0 8px;
+  border-bottom: 1px solid #d9cfb9;
+  padding-bottom: 6px;
+}
+
+.family-avatar {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 15px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #e5dfcc;
+  border: 1px solid #b49a60;
+  font-size: 30px;
+}
+
+.radial-profile .family-link {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin: 5px 0;
+  padding: 8px;
+}
+
+.family-link small {
+  display: block;
+  font-size: 11px;
+  margin-top: 4px;
+}
+
+.family-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.radial-person {
+  transition: opacity 0.2s;
+}
+
+.radial-legend {
+  position: absolute;
+  bottom: 8px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 16px;
+  font-size: 11px;
+  pointer-events: none;
+}
+
+
+/* Controles tactiles del arbol radial */
+@media (max-width: 768px) {
+
+  .radial-svg {
+    touch-action: none;
+    user-select: none;
+  }
+
+  .radial-toolbar {
+    top: 8px;
+    left: 8px;
+    gap: 4px;
+    max-width: calc(100% - 16px);
+  }
+
+  .radial-toolbar button {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 6px 10px;
+    touch-action: manipulation;
+  }
+
+}

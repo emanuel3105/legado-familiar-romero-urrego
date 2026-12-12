@@ -1,0 +1,98 @@
+﻿.admin-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(20, 30, 22, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.admin-login {
+  position: relative;
+  width: 100%;
+  max-width: 420px;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  padding: 35px;
+  background: #f5f0e3;
+  border: 1px solid #b49a60;
+  border-radius: 12px;
+  color: #304535;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.25);
+  font-family: Georgia, serif;
+}
+
+.admin-login h2 {
+  font-size: 30px;
+  text-align: center;
+  margin: 0;
+}
+
+.admin-login p {
+  text-align: center;
+  letter-spacing: 2px;
+  font-size: 11px;
+}
+
+.admin-login h3 {
+  margin: 28px 0 20px;
+  text-align: center;
+}
+
+.admin-login form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-login input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  border: 1px solid #b49a60;
+  border-radius: 5px;
+  background: #fffdf7;
+  color: #304535;
+}
+
+.admin-submit {
+  background: #304535;
+  color: white;
+  padding: 13px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.admin-submit:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.admin-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: #304535;
+  cursor: pointer;
+}
+
+.admin-error {
+  background: #f4dddd;
+  color: #8b2929;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 13px;
+}
+
+.admin-login small {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+}

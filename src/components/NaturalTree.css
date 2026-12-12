@@ -1,0 +1,131 @@
+﻿.natural-workspace {
+  position:relative;
+  width:100%;
+  height:100%;
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+  background:#f5f0e4;
+  color:#304535;
+  font-family:Georgia,serif;
+}
+
+.natural-toolbar {
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+  padding:15px;
+  border-bottom:1px solid #d9cfb9;
+}
+
+.natural-toolbar button,
+.natural-profile button {
+  background:#fffdf7;
+  color:#304535;
+  border:1px solid #b49a60;
+  border-radius:6px;
+  padding:9px 13px;
+  cursor:pointer;
+}
+
+.natural-scroll {
+  flex:1;
+  min-height:0;
+  overflow:auto;
+}
+
+.natural-scroll > svg.natural-svg {
+  display:block;
+  width:auto;
+  height:auto;
+  max-width:none;
+  max-height:none;
+  margin:0 auto;
+  flex:none;
+}
+
+.natural-person {
+  cursor:pointer;
+}
+
+.natural-person:hover ellipse,
+.natural-person:hover circle {
+  stroke:#b49a60;
+  stroke-width:5;
+}
+
+.natural-legend {
+  padding:10px;
+  font-size:12px;
+  text-align:center;
+  border-top:1px solid #d9cfb9;
+}
+
+.natural-profile {
+  position:absolute;
+  right:20px;
+  top:75px;
+  width:260px;
+  max-height:70%;
+  overflow:auto;
+  padding:20px;
+  background:#fffdf7;
+  border:1px solid #b49a60;
+  border-radius:10px;
+  box-shadow:0 4px 18px #30453522;
+}
+
+.natural-profile button {
+  display:block;
+  width:100%;
+  margin-bottom:8px;
+  text-align:left;
+}
+
+.natural-profile small {
+  display:block;
+}
+
+.natural-person ellipse {
+  transition: stroke-width 0.2s, opacity 0.2s;
+}
+
+.natural-person:hover ellipse {
+  stroke: #b49a60;
+  stroke-width: 6;
+}
+
+.natural-scroll {
+  background: radial-gradient(
+    ellipse at center,
+    #faf7ee 0%,
+    #f5f0e4 70%,
+    #ebe5d5 100%
+  );
+}
+
+
+/* Navegacion tactil */
+.natural-scroll {
+  touch-action: none;
+  overscroll-behavior: contain;
+  user-select: none;
+}
+
+.natural-scroll > svg.natural-svg {
+  width: revert;
+  height: revert;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .natural-toolbar {
+    padding: 8px;
+    gap: 4px;
+  }
+
+  .natural-toolbar button {
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+}

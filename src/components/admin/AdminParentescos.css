@@ -1,0 +1,90 @@
+﻿.arp-container {
+  color: #304535;
+  font-family: Georgia, serif;
+}
+
+.arp-container input:not([type="checkbox"]),
+.arp-container select {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #b49a60;
+  border-radius: 5px;
+  background: #fffdf7;
+  color: #304535;
+  font-family: inherit;
+}
+
+.arp-container button {
+  background: #304535;
+  color: #fffdf7;
+  border: 1px solid #b49a60;
+  border-radius: 5px;
+  padding: 10px 15px;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.arp-container button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.arp-container .arp-danger {
+  background: #8b4038;
+}
+
+.arp-section {
+  background: #fffdf7;
+  border: 1px solid #d9cfb9;
+  border-radius: 8px;
+  padding: 18px;
+  margin: 15px 0;
+}
+
+.arp-section h3 {
+  margin-top: 0;
+}
+
+.arp-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid #d9cfb9;
+}
+
+.arp-row small {
+  display: block;
+  margin-top: 5px;
+  color: #82734e;
+}
+
+.arp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.arp-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.arp-success {
+  padding: 12px;
+  background: #e1ebdc;
+  border-radius: 5px;
+}
+
+.arp-error {
+  padding: 12px;
+  background: #f4dddd;
+  color: #8b2929;
+  border-radius: 5px;
+}

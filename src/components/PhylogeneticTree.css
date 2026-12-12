@@ -1,0 +1,181 @@
+﻿.phylo-workspace {
+  width:100%;
+  height:100%;
+  position:relative;
+  overflow:hidden;
+  background:#f5f0e4;
+  color:#304535;
+  font-family:Georgia,serif;
+  display:flex;
+  flex-direction:column;
+}
+
+.phylo-toolbar {
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  padding:16px;
+  border-bottom:1px solid #d9cfb9;
+}
+
+.phylo-workspace button {
+  padding:8px 12px;
+  background:#fffdf7;
+  color:#304535;
+  border:1px solid #b49a60;
+  border-radius:6px;
+  cursor:pointer;
+  font-family:inherit;
+}
+
+.phylo-workspace button:hover {
+  background:#e5dfcc;
+}
+
+.phylo-scroll {
+  flex:1;
+  min-height:0;
+  overflow:auto;
+  cursor:grab;
+  touch-action:none;
+  user-select:none;
+}
+
+.phylo-scroll:active {
+  cursor:grabbing;
+}
+
+.phylo-svg {
+  display:block;
+  flex-shrink:0;
+  max-width:none;
+  max-height:none;
+}
+
+.phylo-person {
+  cursor:pointer;
+  transition:opacity 0.2s;
+}
+
+.phylo-person:hover circle {
+  stroke:#b49a60;
+  stroke-width:4;
+}
+
+.phylo-legend {
+  padding:10px;
+  font-size:11px;
+  text-align:center;
+  border-top:1px solid #d9cfb9;
+}
+
+.phylo-profile {
+  position:absolute;
+  top:80px;
+  right:20px;
+  width:280px;
+  max-width:calc(100% - 40px);
+  max-height:calc(100% - 130px);
+  overflow:auto;
+  padding:20px;
+  box-sizing:border-box;
+  background:#fffdf7;
+  border:1px solid #b49a60;
+  border-radius:10px;
+  box-shadow:0 4px 18px #30453522;
+  z-index:12;
+}
+
+.phylo-avatar {
+  display:grid;
+  place-items:center;
+  width:64px;
+  height:64px;
+  margin:0 auto 15px;
+  border-radius:50%;
+  background:#e5dfcc;
+  border:1px solid #b49a60;
+  font-size:30px;
+}
+
+.phylo-profile h4 {
+  margin:18px 0 8px;
+  padding-bottom:6px;
+  border-bottom:1px solid #d9cfb9;
+}
+
+.phylo-family-link {
+  display:block;
+  width:100%;
+  text-align:left;
+  margin:5px 0;
+}
+
+.phylo-family-link small {
+  display:block;
+  margin-top:4px;
+  font-size:11px;
+}
+
+.phylo-actions {
+  display:flex;
+  gap:8px;
+  margin-top:18px;
+}
+
+.phylo-svg {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.phylo-scroll {
+  overflow: auto;
+  scrollbar-width: thin;
+}
+
+
+.phylo-scroll {
+  display: block !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  overflow: auto !important;
+  text-align: left !important;
+}
+
+.phylo-scroll > svg.phylo-svg {
+  display: block !important;
+  width: auto !important;
+  height: auto !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  position: static !important;
+  transform: none !important;
+  flex: none !important;
+}
+
+
+/* Navegacion tactil */
+.phylo-scroll {
+  touch-action: none;
+  overscroll-behavior: contain;
+  user-select: none;
+}
+
+.phylo-scroll > svg.phylo-svg {
+  width: revert !important;
+  height: revert !important;
+}
+
+@media (max-width: 768px) {
+  .phylo-toolbar {
+    padding: 8px;
+    gap: 4px;
+  }
+
+  .phylo-toolbar button {
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+}

@@ -1,0 +1,100 @@
+﻿.af-container select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #b9a578;
+  border-radius: 5px;
+  background: #fffdf7;
+  font: inherit;
+}
+
+.af-section {
+  background: #faf8f0;
+  border: 1px solid #d8cfb7;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.af-portrait {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #e5dfce;
+  color: #294332;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 15px auto;
+  border: 3px solid #b9a578;
+  font-size: 48px;
+}
+
+.af-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.af-gallery {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(180px, 1fr));
+  gap: 18px;
+}
+
+.af-gallery figure {
+  margin: 0;
+  padding: 12px;
+  border: 1px solid #d8cfb7;
+  border-radius: 6px;
+  background: #fffdf7;
+  overflow: hidden;
+}
+
+.af-gallery img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  background: #eee9dc;
+  border-radius: 4px;
+}
+
+.af-gallery figcaption {
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+.af-gallery small {
+  display: block;
+  margin-bottom: 12px;
+  color: #746d5a;
+}
+
+.af-gallery button {
+  width: 100%;
+}
+
+.af-container input[type="file"] {
+  max-width: 100%;
+}
+
+.af-container button.af-danger {
+  background: #923f32;
+  color: #ffffff;
+  border: 1px solid #793326;
+  border-radius: 5px;
+  padding: 10px 16px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.af-container button.af-danger:hover:not(:disabled) {
+  background: #713026;
+}
+
+.af-container button.af-danger:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+

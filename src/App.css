@@ -1,0 +1,574 @@
+﻿.legacy {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f0e4;
+  color: #344936;
+}
+
+.legacy header {
+  background: #304535;
+  color: #fffaf0;
+  padding: 20px 28px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 3px solid #b49a60;
+}
+
+.legacy header h1 {
+  font-size: 32px;
+  margin: 0;
+  font-weight: normal;
+}
+
+.legacy header span {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #e0c995;
+}
+
+.workspace {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.workspace aside {
+  width: 260px;
+  flex-shrink: 0;
+  overflow-y: auto;
+  padding: 20px;
+  background: #eee7d7;
+  border-right: 1px solid #c6b58e;
+}
+
+.workspace aside h2 {
+  font-size: 23px;
+  color: #344936;
+  margin-bottom: 16px;
+}
+
+.workspace aside h3 {
+  font-size: 20px;
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+.workspace aside button,
+.workspace aside input {
+  display: block;
+  width: 100%;
+  margin: 7px 0;
+  padding: 11px;
+  border: 1px solid #c6b58e;
+  border-radius: 6px;
+  background: #fffdf7;
+  color: #344936;
+  text-align: left;
+  font-size: 14px;
+}
+
+.workspace aside button:hover {
+  background: #dddcc8;
+}
+
+.workspace aside button.active {
+  background: #344936;
+  color: #ffffff;
+}
+
+.workspace aside p {
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.workspace aside section {
+  background: #fffdf7;
+  border: 1px solid #b49a60;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.workspace main {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  background: #f5f0e4;
+}
+
+.react-flow {
+  background: #f5f0e4 !important;
+}
+
+.person {
+  width: 172px;
+  height: 130px;
+  border: 1px solid #b49a60;
+  border-radius: 10px;
+  background: #fffdf7;
+  color: #344936;
+  text-align: center;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  box-shadow: 0 3px 8px #59452f20;
+}
+
+.person.g1,
+.person.g2 {
+  background: #344936;
+  color: #fffdf7;
+}
+
+.person.g3 {
+  background: #798665;
+  color: #ffffff;
+}
+
+.person.g4 {
+  background: #e1e5d5;
+}
+
+.person.g5 {
+  background: #fffdf7;
+}
+
+.person.g6 {
+  background: #eee1c6;
+}
+
+.person:hover {
+  outline: 2px solid #b49a60;
+}
+
+.portrait {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: #e0d6bd;
+  color: #59452f;
+  display: grid;
+  place-items: center;
+  font-size: 22px;
+  border: 1px solid #b49a60;
+}
+
+.personname {
+  font-size: 14px;
+  line-height: 1.2;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.person small {
+  font-size: 10px;
+}
+
+.react-flow__handle {
+  opacity: 0;
+}
+
+.react-flow__controls {
+  border: 1px solid #c6b58e;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: #fffdf7;
+  color: #344936;
+  border-bottom: 1px solid #ddd2ba;
+}
+
+.react-flow__minimap {
+  background: #fffdf7 !important;
+  border: 1px solid #c6b58e;
+  border-radius: 8px;
+  width: 130px;
+  height: 90px;
+}
+
+/* Correccion del fondo del arbol */
+.react-flow,
+.react-flow__renderer,
+.react-flow__pane,
+.react-flow__background {
+  background-color: #f5f0e4 !important;
+}
+
+.react-flow {
+  --xy-background-color: #f5f0e4 !important;
+  --xy-background-color-default: #f5f0e4 !important;
+  color-scheme: light !important;
+}
+
+.react-flow__minimap-mask {
+  fill: #34493620 !important;
+}
+
+
+.view-selector {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 12px;
+  background: #ebe5d7;
+  border-bottom: 1px solid #c6b58e;
+}
+
+.view-selector button {
+  padding: 10px 24px;
+  border: 1px solid #b49a60;
+  border-radius: 6px;
+  background: #fffdf7;
+  color: #304535;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.view-selector button.active {
+  background: #304535;
+  color: #fffaf0;
+}
+
+.view-selector button:hover:not(:disabled) {
+  border-color: #304535;
+}
+
+.view-selector button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+
+.admin-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.admin-header-actions button {
+  background: transparent;
+  color: #e1cea0;
+  border: 1px solid #b49a60;
+  border-radius: 5px;
+  padding: 8px 14px;
+  font-family: Georgia, serif;
+  cursor: pointer;
+}
+
+.admin-header-actions button:hover {
+  background: #b49a60;
+  color: #304535;
+}
+
+.admin-header-actions span {
+  color: #e1cea0;
+  font-size: 12px;
+}
+
+.person .portrait {
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.tree-portrait-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
+}
+
+
+/* =========================================
+   LEGADO FAMILIAR - INTERFAZ RESPONSIVE
+   ========================================= */
+
+.legacy {
+  height: 100vh;
+  height: 100dvh;
+}
+
+@media (max-width: 768px) {
+
+  .legacy header {
+    padding: 12px 14px;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .legacy header h1 {
+    font-size: 23px;
+  }
+
+  .legacy header span {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .admin-header-actions {
+    gap: 6px;
+  }
+
+  .admin-header-actions button {
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .view-selector {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    padding: 7px;
+    gap: 5px;
+  }
+
+  .view-selector button {
+    padding: 10px 3px;
+    font-size: 11px;
+    min-width: 0;
+  }
+
+  .workspace {
+    flex-direction: column;
+    overflow: hidden;
+  }
+
+  .workspace aside {
+    width: 100%;
+    max-height: 25dvh;
+    flex-shrink: 0;
+    padding: 10px 12px;
+    overflow-y: auto;
+    border-right: none;
+    border-bottom: 1px solid #c6b58e;
+  }
+
+  .workspace aside h2 {
+    font-size: 17px;
+    margin-bottom: 6px;
+  }
+
+  .workspace aside h3 {
+    font-size: 15px;
+    margin-top: 10px;
+    margin-bottom: 6px;
+  }
+
+  .workspace aside input {
+    font-size: 16px;
+    padding: 10px;
+    margin: 5px 0;
+  }
+
+  .workspace aside button {
+    font-size: 13px;
+    padding: 9px;
+    margin: 4px 0;
+  }
+
+  .workspace aside section {
+    margin-top: 10px;
+    padding: 10px;
+  }
+
+  .workspace main {
+    width: 100%;
+    flex: 1;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .react-flow {
+    width: 100%;
+    height: 100%;
+    touch-action: none;
+  }
+
+  .react-flow__minimap {
+    display: none;
+  }
+
+  .react-flow__controls-button {
+    width: 32px;
+    height: 32px;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .legacy header h1 {
+    font-size: 20px;
+  }
+
+  .view-selector button {
+    font-size: 10px;
+  }
+
+}
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+  .workspace {
+    flex-direction: row;
+  }
+
+  .workspace aside {
+    width: 180px;
+    max-height: none;
+  }
+
+  .legacy header {
+    padding: 6px 12px;
+  }
+
+  .legacy header h1 {
+    font-size: 18px;
+  }
+
+}
+
+
+/* MENU PLEGABLE PARA DISPOSITIVOS MOVILES */
+
+.workspace aside .mobile-branches-toggle {
+  display: none;
+}
+
+.family-branches {
+  display: block;
+}
+
+@media (max-width: 768px) {
+
+  .legacy header {
+    padding: 10px 12px;
+    gap: 6px;
+  }
+
+  .legacy header h1 {
+    font-size: 22px;
+  }
+
+  .legacy header > div:nth-child(2) {
+    font-size: 11px;
+  }
+
+  .admin-header-actions span {
+    display: none;
+  }
+
+  .admin-header-actions button {
+    font-size: 11px;
+    padding: 6px 9px;
+  }
+
+  .workspace aside {
+    width: 100%;
+    max-height: 38dvh;
+    padding: 8px 12px;
+    overflow-y: auto;
+  }
+
+  .workspace aside > h2 {
+    display: none;
+  }
+
+  .workspace aside .mobile-branches-toggle {
+    display: block;
+    background: #344936;
+    color: #fffaf0;
+    text-align: center;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  .family-branches {
+    display: none;
+  }
+
+  .family-branches.is-open {
+    display: block;
+    max-height: 22dvh;
+    overflow-y: auto;
+  }
+
+  .family-branches h3 {
+    display: none;
+  }
+
+  .workspace aside section {
+    padding: 8px;
+    margin-top: 6px;
+  }
+
+  .workspace aside section h3 {
+    font-size: 14px;
+    margin: 0 0 5px;
+  }
+
+  .workspace aside section p {
+    font-size: 11px;
+    margin-bottom: 3px;
+  }
+
+  .workspace main {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+  }
+
+}
+
+@media (max-width: 768px) and (orientation: landscape)
+and (max-height: 500px) {
+
+  .workspace {
+    flex-direction: row;
+  }
+
+  .workspace aside {
+    width: 180px;
+    max-height: none;
+  }
+
+  .family-branches.is-open {
+    max-height: 40dvh;
+  }
+
+}
+
+
+/* Navegacion tactil del arbol clasico */
+@media (max-width: 768px) {
+
+  .react-flow__pane,
+  .react-flow__renderer {
+    touch-action: none;
+  }
+
+  .react-flow__controls-button {
+    width: 44px;
+    height: 44px;
+    touch-action: manipulation;
+  }
+
+  .react-flow__controls {
+    bottom: 12px;
+    left: 12px;
+  }
+
+}
