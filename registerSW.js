@@ -1,1 +1,0 @@
-if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/legado-familiar-romero-urrego/sw.js', { scope: '/legado-familiar-romero-urrego/' })})}
