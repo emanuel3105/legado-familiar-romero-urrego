@@ -1,14 +1,27 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/legado-familiar-romero-urrego/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>legado-familiar-romero-urrego</title>
-    <script type="module" crossorigin src="/legado-familiar-romero-urrego/assets/index-CtlgDURE.js"></script>
-    <link rel="stylesheet" crossorigin href="/legado-familiar-romero-urrego/assets/index-ChDcWx0m.css">
+      <script>
+      window.legadoInstallPrompt = null;
+
+      window.addEventListener('beforeinstallprompt', function(event) {
+        event.preventDefault();
+        window.legadoInstallPrompt = event;
+      });
+
+      window.addEventListener('appinstalled', function() {
+        window.legadoInstallPrompt = null;
+      });
+    </script>
+    <script type="module" crossorigin src="/legado-familiar-romero-urrego/assets/index-D0Lu9AAx.js"></script>
+    <link rel="stylesheet" crossorigin href="/legado-familiar-romero-urrego/assets/index-BNz3Ay3h.css">
   <link rel="manifest" href="/legado-familiar-romero-urrego/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/legado-familiar-romero-urrego/registerSW.js"></script></head>
   <body>
     <div id="root"></div>
   </body>
 </html>
+
